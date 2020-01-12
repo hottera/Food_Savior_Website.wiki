@@ -1,9 +1,14 @@
-**How did you experience the tripple workload:**
-* project management agreements,
-* handling documentation via GitHub,
-* implementing the actual changes for the website
+> How did you experience the triple workload:
+> * project management agreements,
+> * handling documentation via GitHub,
+> * implementing the actual changes for the website
 
-**When was managing issues and changes a support and when was it a barrier?**
+First of all we would like to say that the overall workload was rather manageable. Due to effective scheduling we were able to finish the assigned tasks in time. Fast and proper communication among all members of our team played a crucial part in the successful finish of this project. However, it is worth to mention that handling documentation via GitHub was the most demanding part since none of our team members had had experience in this area.
 
-**Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?**
-Yes, it became clear what tasks we have. Easier to understand which team member is responsible for which stage of the project.
+> When was managing issues and changes a support and when was it a barrier?
+
+Managing issues and changes was mostly a support, because for managing the vast majority of occurring problems it was needed more than one team member, either for solving a problem in team or for a short approval of the solution. Still at some stages of this project it was rather a barrier when not all the team members had a possibility (lack of time or unable to access our repository due to technical problems) to check new issues or review the changes.  
+
+> Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?
+
+Our team certainly benefited from the GitHub setup. It was important to have a platform which can be used as a main tool for coordinating all parts and stages of our project. We gained important skills and acquired knowledge in agile project-management and in GitHub basics. This practical knowledge should be also beneficial for our future careers.

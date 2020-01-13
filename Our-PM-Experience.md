@@ -5,7 +5,7 @@
 
 * First of all, we would like to say that the overall workload was rather manageable. Due to effective scheduling, we were able to finish the assigned tasks on time. Fast and proper communication among all members of our team played a crucial part in the successful finish of this project.
 * However, it is worth to mention that handling documentation via GitHub was the most demanding part since none of our team members had had experience in this area.
-* We found the possibility of implementing the actual changes for the website extremely and especially helpful for the speed of work.
+* We found the possibility of implementing the actual changes for the website especially helpful for the speed of work.
 
 > When was managing issues and changes a support and when was it a barrier?
 

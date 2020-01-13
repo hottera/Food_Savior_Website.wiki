@@ -3,7 +3,7 @@
 > * handling documentation via GitHub,
 > * implementing the actual changes for the website
 
-* First of all, we would like to say that the overall workload was rather manageable. Due to effective scheduling, we were able to finish the assigned tasks on time. Fast and proper communication among all members of our team played a crucial part in the successful finish of this project.
+* First of all, we would like to say that the overall workload was rather manageable. Due to effective scheduling, we were able to finish the assigned tasks on time.
 * However, it is worth to mention that handling documentation via GitHub was the most demanding part since none of our team members had had experience in this area.
 * We found the possibility of implementing the actual changes for the website especially helpful for the speed of work.
 

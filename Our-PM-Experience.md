@@ -5,11 +5,12 @@
 
 * First of all, we would like to say that the overall workload was rather manageable. Due to effective scheduling, we were able to finish the assigned tasks on time. Fast and proper communication among all members of our team played a crucial part in the successful finish of this project.
 * However, it is worth to mention that handling documentation via GitHub was the most demanding part since none of our team members had had experience in this area.
-* We found the possibility of implementing the actual changes for the website extremely and especially helpful.
+* We found the possibility of implementing the actual changes for the website extremely and especially helpful for the speed of work.
 
 > When was managing issues and changes a support and when was it a barrier?
 
-* Managing issues and changes was mostly a support, because for managing the vast majority of occurring problems it was needed more than one team member, either for solving a problem in the team or for a short approval of the solution. Still, at some stages of this project it was rather a barrier when not all the team members had a possibility (lack of time or unable to access our repository due to technical problems) to check new issues or review the changes. 
+* Managing issues and changes was mostly a support, because for managing the vast majority of occurring problems it was needed more than one team member, either for solving a problem in the team or for a short approval of the solution.
+* Still, at some stages of this project it was rather a barrier when not all the team members had a possibility (lack of time or unable to access our repository due to technical problems) to check new issues or review the changes. 
 * Mostly it gave us good experience in task management, understanding of the concept of the division of labor and the delegation of duties (role management).
 
 > Did you feel your team benefited from the GitHub setup (project wiki, issues definition, Kanban)? Why or why not?

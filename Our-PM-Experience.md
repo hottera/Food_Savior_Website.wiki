@@ -12,7 +12,7 @@
 Because ever team member had a clearly assigned role in this project, creating and managing issues was an important working tool and one of the key factors for the documentation process of the website. 
 Because of our agreement to create new issues if a member thinks a change or contribution to the site was necessary it helped the other members to keep track of the iteration process and furthermore provided us with the necessary information of who made the changes – if questions would occur.
 
-On the other hand, this working style also provide same drawbacks. It led to the result that several Issues have been made, containing only the initiators idea and notes but no further commentary or contributions from the other persons.
+On the other hand, this working style also provide same drawbacks. It led to the result that several Issues have been made, containing only the initiators idea and notes but no further commentary or contributions from other persons.
 
 Given the fact that we also communicated on several social media platforms this was, after all no big problem for our project, but it leads to some “missing links” if we now look back and analyze our working style and process.
 

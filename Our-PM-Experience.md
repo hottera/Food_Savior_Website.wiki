@@ -4,8 +4,8 @@
 > * implementing the actual changes for the website
 
 * First of all, we would like to say that the overall workload was rather manageable. Due to effective scheduling, we were able to finish the assigned tasks on time.
-* However, it is worth to mention that handling documentation via GitHub was the most demanding part since none of our team members had had experience in this area.
 * Because we split up our task each member of the team had a clear field to work with. Therefore, we could spend a decent amount of time into our preparations which made the implementation later on a lot easier. It also helped during our implementing phase that some of us already had some basic experience with HTML/CSS.
+* However, it is worth to mention that handling documentation via GitHub was the most demanding part since none of our team members had had experience in this area.
 
 > When was managing issues and changes a support and when was it a barrier?
 

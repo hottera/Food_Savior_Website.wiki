@@ -16,7 +16,7 @@ On the other hand, this working style also provide same drawbacks. It led to the
 
 Given the fact that we also communicated on several social media platforms this was, after all no big problem for our project, but it leads to some “missing links” if we now look back and analyze our working style and process.
 
-It is clearly something we would change in future projects, along with the fact to contribute also more of our preparation work and iteration of that, and not only our final results and changes on github.
+It is clearly something we would change in future projects, along with the fact to contribute also more of our preparation work and iterations of that, and not only our final results and changes on github.
 
 
 > How did the team handled issues treatment during the project?
